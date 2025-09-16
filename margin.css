@@ -1,0 +1,95 @@
+/* Código CSS que você já tinha, corrigido e limpo */
+body {
+    background-color: rgba(99, 14, 14, 0.616);
+    min-height: 100%; /* Garante que o corpo ocupe pelo menos a altura da tela */
+    display: flex; /* Transforma o body em um container flex */
+    flex-direction: column; /* Organiza os elementos verticalmente */
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+}
+
+h2, p {
+    padding: 0px 20px;
+}
+
+nav {
+    padding: 8px 100px;
+    text-align: center;
+    color: brown;
+    background-color: rgba(99, 14, 14, 0.616);
+}
+
+.header {
+    background-color: #252525;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.header h1 {
+    font-size: 18px;
+}
+
+.header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.caixa {
+    background-color: rgb(136, 92, 67);
+    width: 200px;
+    height: 100px;
+    margin-top: 100%;
+    margin-right: 30px;
+    margin-bottom: 50px;
+    margin-left: 80px;
+}
+
+
+.footer {
+    position: fixed;
+     width: 100%;  
+    bottom: 0;
+    left: 0;
+    right: 100%;
+    background-color: #d1070786;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 1px;
+    color: #fff;
+    font-size: 13px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    
+}/* Empurra o rodapé para o final do container */
+
+
+/* Os estilos .doctor e @media (max-width: 600px) podem ser mantidos como estão. */
+  .footer div {
+    text-align: center;
+        }
+        .footer div img {
+            width: 24px;
+            height: 24px;
+            align-items: center;
+            justify-content:center;
+
+            padding: 10px 10px;
+            
+    
+    
+        }
